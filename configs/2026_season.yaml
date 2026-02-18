@@ -1,0 +1,175 @@
+﻿season:
+  year: 2026
+  races:
+    - Australia
+    - China
+    - Japan
+    - Bahrain
+    - Saudi Arabia
+    - Miami
+    - Canada
+    - Monaco
+    - Barcelona-Catalunya
+    - Austria
+    - Great Britain
+    - Belgium
+    - Hungary
+    - Netherlands
+    - Italy
+    - Spain
+    - Azerbaijan
+    - Singapore
+    - United States
+    - Mexico
+    - Brazil
+    - Las Vegas
+    - Qatar
+    - Abu Dhabi
+points:
+  - 25
+  - 18
+  - 15
+  - 12
+  - 10
+  - 8
+  - 6
+  - 4
+  - 2
+  - 1
+simulation:
+  seed: 42
+  race_iterations: 5000
+  season_iterations: 2000
+  randomness_std: 1.25
+model_weights:
+  driver_rating: 1.0
+  team_rating: 0.8
+  driver_form: 0.4
+  team_form: 0.3
+  qualifying: 0.5
+  race_pace: 0.7
+
+drivers:
+  - id: VER
+    name: Max Verstappen
+    team: RBR
+    driver_rating: 9.8
+  - id: HAD
+    name: Isack Hadjar
+    team: RBR
+    driver_rating: 8.2
+  - id: LEC
+    name: Charles Leclerc
+    team: FER
+    driver_rating: 9.0
+  - id: HAM
+    name: Lewis Hamilton
+    team: FER
+    driver_rating: 9.1
+  - id: RUS
+    name: George Russell
+    team: MER
+    driver_rating: 8.9
+  - id: ANT
+    name: Kimi Antonelli
+    team: MER
+    driver_rating: 8.3
+  - id: NOR
+    name: Lando Norris
+    team: MCL
+    driver_rating: 8.9
+  - id: PIA
+    name: Oscar Piastri
+    team: MCL
+    driver_rating: 8.5
+  - id: ALO
+    name: Fernando Alonso
+    team: AMR
+    driver_rating: 8.7
+  - id: STR
+    name: Lance Stroll
+    team: AMR
+    driver_rating: 7.9
+  - id: GAS
+    name: Pierre Gasly
+    team: ALP
+    driver_rating: 8.1
+  - id: COL
+    name: Franco Colapinto
+    team: ALP
+    driver_rating: 7.8
+  - id: OCO
+    name: Esteban Ocon
+    team: HAA
+    driver_rating: 8.0
+  - id: BEA
+    name: Oliver Bearman
+    team: HAA
+    driver_rating: 7.7
+  - id: LAW
+    name: Liam Lawson
+    team: RB
+    driver_rating: 8.0
+  - id: LIN
+    name: Arvid Lindblad
+    team: RB
+    driver_rating: 7.6
+  - id: ALB
+    name: Alexander Albon
+    team: WIL
+    driver_rating: 8.1
+  - id: SAI
+    name: Carlos Sainz
+    team: WIL
+    driver_rating: 8.6
+  - id: HUL
+    name: Nico Hulkenberg
+    team: AUD
+    driver_rating: 8.1
+  - id: BOR
+    name: Gabriel Bortoleto
+    team: AUD
+    driver_rating: 7.7
+  - id: PER
+    name: Sergio Perez
+    team: CAD
+    driver_rating: 8.4
+  - id: BOT
+    name: Valtteri Bottas
+    team: CAD
+    driver_rating: 8.0
+
+teams:
+  - id: RBR
+    name: Red Bull Racing
+    team_rating: 9.6
+  - id: FER
+    name: Ferrari
+    team_rating: 9.0
+  - id: MER
+    name: Mercedes
+    team_rating: 8.9
+  - id: MCL
+    name: McLaren
+    team_rating: 8.7
+  - id: AMR
+    name: Aston Martin
+    team_rating: 8.2
+  - id: ALP
+    name: Alpine
+    team_rating: 7.9
+  - id: HAA
+    name: Haas F1 Team
+    team_rating: 7.6
+  - id: RB
+    name: Racing Bulls
+    team_rating: 7.7
+  - id: WIL
+    name: Williams
+    team_rating: 7.8
+  - id: AUD
+    name: Audi
+    team_rating: 7.9
+  - id: CAD
+    name: Cadillac
+    team_rating: 7.7
